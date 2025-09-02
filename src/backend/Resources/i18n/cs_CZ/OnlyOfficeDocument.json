@@ -1,0 +1,69 @@
+{
+    "labels": {
+        "OnlyOffice Documents": "OnlyOffice Dokumenty",
+        "Create OnlyOffice Document": "Vytvořit OnlyOffice Dokument",
+        "Document Editor": "Editor Dokumentů",
+        "My Documents": "Moje Dokumenty",
+        "Shared Documents": "Sdílené Dokumenty",
+        "Open in Editor": "Otevřít v Editoru",
+        "Download Document": "Stáhnout Dokument",
+        "Convert Document": "Konvertovat Dokument",
+        "Share Document": "Sdílet Dokument"
+    },
+    "fields": {
+        "name": "Název Dokumentu",
+        "description": "Popis",
+        "documentType": "Typ Dokumentu",
+        "fileType": "Typ Souboru",
+        "status": "Stav",
+        "fileUrl": "URL Souboru",
+        "downloadUrl": "URL ke Stažení",
+        "editorUrl": "URL Editoru",
+        "fileSize": "Velikost Souboru",
+        "lastEdited": "Naposledy Upraveno",
+        "isShared": "Sdíleno",
+        "shareMode": "Režim Sdílení",
+        "documentKey": "Klíč Dokumentu",
+        "version": "Verze",
+        "assignedUser": "Přiřazený Uživatel",
+        "teams": "Týmy",
+        "parent": "Vztaženo k"
+    },
+    "options": {
+        "documentType": {
+            "Word": "Word Dokument",
+            "Excel": "Excel Tabulka",
+            "PowerPoint": "PowerPoint Prezentace"
+        },
+        "fileType": {
+            "docx": "Word Dokument (.docx)",
+            "xlsx": "Excel Tabulka (.xlsx)",
+            "pptx": "PowerPoint Prezentace (.pptx)",
+            "doc": "Word Dokument (.doc)",
+            "xls": "Excel Tabulka (.xls)",
+            "ppt": "PowerPoint Prezentace (.ppt)",
+            "odt": "OpenDocument Text (.odt)",
+            "ods": "OpenDocument Tabulka (.ods)",
+            "odp": "OpenDocument Prezentace (.odp)",
+            "pdf": "PDF Dokument (.pdf)"
+        },
+        "status": {
+            "Draft": "Návrh",
+            "InProgress": "Rozpracováno",
+            "Review": "Na Kontrole",
+            "Completed": "Dokončeno",
+            "Archived": "Archivováno"
+        },
+        "shareMode": {
+            "view": "Pouze Zobrazení",
+            "edit": "Přístup k Úpravám",
+            "comment": "Pouze Komentáře"
+        }
+    },
+    "tooltips": {
+        "isShared": "Povolit sdílení s ostatními uživateli",
+        "shareMode": "Úroveň oprávnění pro sdílené uživatele",
+        "documentKey": "Jedinečný identifikátor pro OnlyOffice editor",
+        "parent": "Propojit tento dokument s jiným záznamem"
+    }
+}

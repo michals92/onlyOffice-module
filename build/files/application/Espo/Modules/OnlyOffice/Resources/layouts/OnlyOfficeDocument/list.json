@@ -1,0 +1,27 @@
+[
+    {
+        "name": "name",
+        "link": true
+    },
+    {
+        "name": "documentType"
+    },
+    {
+        "name": "fileType"
+    },
+    {
+        "name": "status"
+    },
+    {
+        "name": "assignedUser"
+    },
+    {
+        "name": "isShared"
+    },
+    {
+        "name": "modifiedAt"
+    },
+    {
+        "name": "createdBy"
+    }
+]

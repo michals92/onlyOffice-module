@@ -1,0 +1,15 @@
+{
+    "entity": true,
+    "layouts": true,
+    "tab": true,
+    "acl": true,
+    "customizable": true,
+    "importable": false,
+    "notifications": true,
+    "calendar": false,
+    "activities": true,
+    "historyDisabled": false,
+    "color": "#2c5aa0",
+    "iconClass": "fas fa-file-alt",
+    "module": "OnlyOffice"
+}
