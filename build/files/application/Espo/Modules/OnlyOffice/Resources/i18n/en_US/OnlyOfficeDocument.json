@@ -1,0 +1,69 @@
+{
+    "labels": {
+        "OnlyOffice Documents": "OnlyOffice Documents",
+        "Create OnlyOffice Document": "Create OnlyOffice Document",
+        "Document Editor": "Document Editor",
+        "My Documents": "My Documents",
+        "Shared Documents": "Shared Documents",
+        "Open in Editor": "Open in Editor",
+        "Download Document": "Download Document",
+        "Convert Document": "Convert Document",
+        "Share Document": "Share Document"
+    },
+    "fields": {
+        "name": "Document Name",
+        "description": "Description",
+        "documentType": "Document Type",
+        "fileType": "File Type",
+        "status": "Status",
+        "fileUrl": "File URL",
+        "downloadUrl": "Download URL",
+        "editorUrl": "Editor URL",
+        "fileSize": "File Size",
+        "lastEdited": "Last Edited",
+        "isShared": "Shared",
+        "shareMode": "Share Mode",
+        "documentKey": "Document Key",
+        "version": "Version",
+        "assignedUser": "Assigned User",
+        "teams": "Teams",
+        "parent": "Related To"
+    },
+    "options": {
+        "documentType": {
+            "Word": "Word Document",
+            "Excel": "Excel Spreadsheet",
+            "PowerPoint": "PowerPoint Presentation"
+        },
+        "fileType": {
+            "docx": "Word Document (.docx)",
+            "xlsx": "Excel Spreadsheet (.xlsx)",
+            "pptx": "PowerPoint Presentation (.pptx)",
+            "doc": "Word Document (.doc)",
+            "xls": "Excel Spreadsheet (.xls)",
+            "ppt": "PowerPoint Presentation (.ppt)",
+            "odt": "OpenDocument Text (.odt)",
+            "ods": "OpenDocument Spreadsheet (.ods)",
+            "odp": "OpenDocument Presentation (.odp)",
+            "pdf": "PDF Document (.pdf)"
+        },
+        "status": {
+            "Draft": "Draft",
+            "InProgress": "In Progress",
+            "Review": "Under Review",
+            "Completed": "Completed",
+            "Archived": "Archived"
+        },
+        "shareMode": {
+            "view": "View Only",
+            "edit": "Edit Access",
+            "comment": "Comment Only"
+        }
+    },
+    "tooltips": {
+        "isShared": "Enable sharing with other users",
+        "shareMode": "Permission level for shared users",
+        "documentKey": "Unique identifier for OnlyOffice editor",
+        "parent": "Link this document to another record"
+    }
+}

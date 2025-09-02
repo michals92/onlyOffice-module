@@ -1,0 +1,31 @@
+{
+    "controller": "controllers/record",
+    "iconClass": "fas fa-file-alt",
+    "color": "#2c5aa0",
+    "views": {
+        "list": "onlyoffice:views/onlyoffice-document/list",
+        "detail": "onlyoffice:views/onlyoffice-document/detail",
+        "edit": "onlyoffice:views/onlyoffice-document/edit"
+    },
+    "recordViews": {
+        "list": "onlyoffice:views/onlyoffice-document/record/list",
+        "detail": "onlyoffice:views/onlyoffice-document/record/detail"
+    },
+    "modalViews": {
+        "select": "onlyoffice:views/onlyoffice-document/modals/select"
+    },
+    "menu": {
+        "list": [
+            {
+                "label": "Create Document", 
+                "action": "createDocument",
+                "acl": "create"
+            },
+            {
+                "label": "Upload Document",
+                "action": "uploadDocument", 
+                "acl": "create"
+            }
+        ]
+    }
+}

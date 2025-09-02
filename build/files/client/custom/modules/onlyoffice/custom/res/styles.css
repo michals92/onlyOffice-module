@@ -1,0 +1,219 @@
+/* ===================================================================
+   OnlyOffice Document Editor - Full Screen UI Enhancement v7.1.0
+   =================================================================== */
+
+/* Enhanced container for better height management */
+.onlyoffice-enhanced-container {
+    height: 100vh !important;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Full-screen mode: Hide EspoCRM header when editing */
+.onlyoffice-fullscreen-mode .main-header {
+    display: none !important;
+}
+
+.onlyoffice-fullscreen-mode .content-body {
+    top: 0 !important;
+    height: 100vh !important;
+}
+
+.onlyoffice-fullscreen-mode .page-header {
+    display: none !important;
+}
+
+/* Enhanced toolbar with full-screen toggle */
+.onlyoffice-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-bottom: 1px solid #dee2e6;
+    min-height: 50px;
+    z-index: 1000;
+}
+
+.toolbar-left h4 {
+    margin: 0;
+    color: white;
+    font-size: 16px;
+}
+
+.toolbar-left .badge {
+    background: rgba(255,255,255,0.2);
+    color: white;
+    margin-left: 8px;
+}
+
+.toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.toolbar-right .btn {
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.1);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.toolbar-right .btn:hover {
+    background: rgba(255,255,255,0.2);
+    color: white;
+    transform: translateY(-1px);
+}
+
+.toolbar-right .btn-success {
+    background: #28a745;
+    border-color: #28a745;
+}
+
+.toolbar-right .btn-fullscreen {
+    background: rgba(255,255,255,0.15);
+    border-color: rgba(255,255,255,0.4);
+}
+
+.toolbar-right .btn-fullscreen:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+/* Enhanced editor frame with dynamic height */
+.onlyoffice-editor-frame {
+    flex: 1;
+    width: 100% !important;
+    height: calc(100vh - 120px) !important;
+    min-height: 600px;
+    background: #fff;
+    border: none;
+    display: block;
+}
+
+/* Full-screen mode adjustments */
+.onlyoffice-fullscreen-mode .onlyoffice-editor-frame {
+    height: calc(100vh - 50px) !important;
+    min-height: calc(100vh - 50px) !important;
+}
+
+/* Status bar enhancements */
+.onlyoffice-status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 20px;
+    background: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+    font-size: 12px;
+    min-height: 36px;
+    z-index: 999;
+}
+
+.connection-status {
+    font-weight: 500;
+}
+
+.status-right {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.keyboard-shortcuts {
+    color: #6c757d;
+    font-size: 11px;
+}
+
+/* Modal improvements for better full-screen experience */
+.onlyoffice-modal .modal-dialog {
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    max-width: none;
+    max-height: none;
+}
+
+.onlyoffice-modal .modal-content {
+    height: 100vh;
+    border-radius: 0;
+    border: none;
+}
+
+.onlyoffice-modal .modal-body {
+    padding: 0;
+    height: 100vh;
+}
+
+.onlyoffice-modal .modal-header {
+    display: none;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .onlyoffice-toolbar {
+        padding: 8px 15px;
+        flex-wrap: wrap;
+    }
+    
+    .toolbar-left h4 {
+        font-size: 14px;
+    }
+    
+    .toolbar-right .btn {
+        padding: 4px 8px;
+        font-size: 12px;
+    }
+    
+    .onlyoffice-editor-frame {
+        height: calc(100vh - 100px) !important;
+    }
+    
+    .onlyoffice-fullscreen-mode .onlyoffice-editor-frame {
+        height: calc(100vh - 40px) !important;
+    }
+}
+
+/* Print mode adjustments */
+@media print {
+    .onlyoffice-toolbar,
+    .onlyoffice-status-bar {
+        display: none !important;
+    }
+    
+    .onlyoffice-editor-frame {
+        height: 100% !important;
+        min-height: 100% !important;
+    }
+}
+
+/* High DPI display optimizations */
+@media (-webkit-min-device-pixel-ratio: 2) {
+    .onlyoffice-editor-frame {
+        image-rendering: -webkit-optimize-contrast;
+    }
+}
+
+/* Zoom level adjustments */
+.onlyoffice-zoom-indicator {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    z-index: 1001;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.onlyoffice-zoom-indicator.show {
+    opacity: 1;
+}

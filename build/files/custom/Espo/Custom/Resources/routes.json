@@ -1,0 +1,18 @@
+[
+    {
+        "route": "/OnlyOfficeCallback/:id",
+        "method": "POST",
+        "params": {
+            "controller": "OnlyOfficeCallback",
+            "action": "index"
+        }
+    },
+    {
+        "route": "/OnlyOfficeCallback/:id",
+        "method": "OPTIONS",
+        "params": {
+            "controller": "OnlyOfficeCallback",
+            "action": "index"
+        }
+    }
+]

@@ -1,0 +1,9 @@
+{
+    "name": "OnlyOffice",
+    "version": "1.0.0",
+    "description": "OnlyOffice Document Editor integration for EspoCRM",
+    "author": "OnlyOffice Integration Team",
+    "php": [">=8.0"],
+    "dependencies": [],
+    "order": 20
+}
